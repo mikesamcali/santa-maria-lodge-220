@@ -1,0 +1,179 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Santa Maria Lodge 220 - Italian American Club">
+	<Header />
+	
+	<main>
+		<!-- Hero Section -->
+		<section class="relative bg-gradient-to-r from-italian-green to-lodge-navy text-white py-20">
+			<div class="absolute inset-0 bg-black bg-opacity-30"></div>
+			<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h1 class="font-display text-5xl md:text-6xl font-bold mb-6">
+					Benvenuti alla Santa Maria Lodge 220
+				</h1>
+				<p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+					Welcome to our Italian American Club - Preserving heritage, building community, celebrating culture
+				</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center">
+					<a href="/membership" class="bg-lodge-gold text-lodge-navy px-8 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+						Join Our Family
+					</a>
+					<a href="/events" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-lodge-navy transition-colors">
+						Upcoming Events
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-12">
+					<h2 class="font-display text-4xl font-bold text-lodge-navy mb-4">
+						La Nostra Storia - Our Story
+					</h2>
+					<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+						For generations, Santa Maria Lodge 220 has been the heart of Italian culture in our community
+					</p>
+				</div>
+				
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+					<div>
+						<h3 class="font-display text-2xl font-semibold text-lodge-navy mb-4">
+							Preserving Italian Heritage
+						</h3>
+						<p class="text-gray-700 mb-6">
+							Founded by Italian immigrants who brought their traditions, values, and love for community to America, 
+							our lodge has been a beacon of Italian culture for over a century. We honor our ancestors while 
+							embracing the future.
+						</p>
+						<ul class="space-y-3 text-gray-700">
+							<li class="flex items-center">
+								<span class="text-italian-green mr-3">🇮🇹</span>
+								Authentic Italian cultural events and celebrations
+							</li>
+							<li class="flex items-center">
+								<span class="text-italian-green mr-3">🍝</span>
+								Traditional Italian cooking and dining experiences
+							</li>
+							<li class="flex items-center">
+								<span class="text-italian-green mr-3">🎭</span>
+								Language classes and cultural education programs
+							</li>
+							<li class="flex items-center">
+								<span class="text-italian-green mr-3">⚽</span>
+								Bocce ball league and recreational activities
+							</li>
+						</ul>
+					</div>
+					<div class="bg-gray-100 rounded-lg p-8">
+						<div class="text-center">
+							<img src="/italian-heritage.jpg" alt="Italian Heritage" class="w-full h-64 object-cover rounded-lg mb-4" />
+							<blockquote class="italic text-gray-600 mb-4">
+								"La famiglia è tutto" - Family is everything
+							</blockquote>
+							<p class="text-sm text-gray-500">
+								This motto guides everything we do at Santa Maria Lodge 220
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Events Preview -->
+		<section class="py-16 bg-gray-50">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-12">
+					<h2 class="font-display text-4xl font-bold text-lodge-navy mb-4">
+						Upcoming Events
+					</h2>
+					<p class="text-xl text-gray-600">
+						Join us for authentic Italian experiences and community celebrations
+					</p>
+				</div>
+				
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+					<!-- Event 1 -->
+					<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+						<div class="h-48 bg-italian-green flex items-center justify-center">
+							<span class="text-white text-6xl">🍝</span>
+						</div>
+						<div class="p-6">
+							<h3 class="font-semibold text-xl mb-2">Monthly Italian Dinner</h3>
+							<p class="text-gray-600 mb-4">
+								Authentic Italian cuisine prepared by our members using traditional family recipes.
+							</p>
+							<div class="text-sm text-gray-500">
+								<p>📅 First Saturday of every month</p>
+								<p>🕕 6:00 PM - 9:00 PM</p>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Event 2 -->
+					<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+						<div class="h-48 bg-italian-red flex items-center justify-center">
+							<span class="text-white text-6xl">⚽</span>
+						</div>
+						<div class="p-6">
+							<h3 class="font-semibold text-xl mb-2">Bocce Ball Tournament</h3>
+							<p class="text-gray-600 mb-4">
+								Join our weekly bocce ball games and seasonal tournaments. All skill levels welcome!
+							</p>
+							<div class="text-sm text-gray-500">
+								<p>📅 Every Thursday</p>
+								<p>🕕 7:00 PM - 9:00 PM</p>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Event 3 -->
+					<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+						<div class="h-48 bg-lodge-gold flex items-center justify-center">
+							<span class="text-lodge-navy text-6xl">🎭</span>
+						</div>
+						<div class="p-6">
+							<h3 class="font-semibold text-xl mb-2">Italian Language Classes</h3>
+							<p class="text-gray-600 mb-4">
+								Learn Italian with native speakers in a fun, supportive environment.
+							</p>
+							<div class="text-sm text-gray-500">
+								<p>📅 Tuesdays & Thursdays</p>
+								<p>🕕 7:00 PM - 8:30 PM</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="text-center mt-8">
+					<a href="/events" class="bg-italian-green text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors">
+						View All Events
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Membership CTA -->
+		<section class="py-16 bg-lodge-navy text-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h2 class="font-display text-4xl font-bold mb-6">
+					Diventa Parte della Famiglia
+				</h2>
+				<p class="text-xl mb-8 max-w-3xl mx-auto">
+					Become part of our Italian American family. Whether you're Italian by heritage or by heart, 
+					you're welcome at Santa Maria Lodge 220.
+				</p>
+				<a href="/membership" class="bg-lodge-gold text-lodge-navy px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-400 transition-colors">
+					Learn About Membership
+				</a>
+			</div>
+		</section>
+	</main>
+	
+	<Footer />
+</Layout>

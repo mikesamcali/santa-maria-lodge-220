@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="55" fill="#1e3a8a" stroke="#FFD700" stroke-width="3"/>
+  <circle cx="60" cy="45" r="25" fill="none" stroke="#FFD700" stroke-width="2"/>
+  <text x="60" y="50" text-anchor="middle" font-family="serif" font-size="16" font-weight="bold" fill="#FFD700">SM</text>
+  <text x="60" y="80" text-anchor="middle" font-family="serif" font-size="18" font-weight="bold" fill="#FFFFFF">220</text>
+  <text x="60" y="95" text-anchor="middle" font-family="serif" font-size="8" font-weight="bold" fill="#FFD700">LODGE</text>
+  
+  <!-- Italian flag colors accent -->
+  <rect x="20" y="15" width="80" height="4" fill="#009246"/>
+  <rect x="20" y="19" width="80" height="4" fill="#FFFFFF"/>
+  <rect x="20" y="23" width="80" height="4" fill="#CE2B37"/>
+</svg>

@@ -1,0 +1,309 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Events - Santa Maria Lodge 220" description="Discover upcoming events at Santa Maria Lodge 220. Join us for Italian dinners, cultural celebrations, bocce ball tournaments, and more.">
+	<Header />
+	
+	<main>
+		<!-- Page Header -->
+		<section class="bg-gradient-to-r from-italian-green to-lodge-navy text-white py-16">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h1 class="font-display text-5xl font-bold mb-4">
+					Eventi - Events
+				</h1>
+				<p class="text-xl max-w-3xl mx-auto">
+					Join us for authentic Italian experiences and community celebrations
+				</p>
+			</div>
+		</section>
+
+		<!-- Upcoming Events -->
+		<section class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-12">
+					<h2 class="font-display text-4xl font-bold text-lodge-navy mb-6">
+						Upcoming Events
+					</h2>
+					<p class="text-xl text-gray-600">
+						Mark your calendars for these exciting upcoming events
+					</p>
+				</div>
+				
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+					<!-- Event 1 -->
+					<div class="bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden">
+						<div class="bg-italian-green text-white p-4">
+							<div class="flex justify-between items-start">
+								<div>
+									<h3 class="font-display text-2xl font-bold mb-2">Monthly Italian Dinner</h3>
+									<p class="text-green-100">Authentic Italian cuisine by our members</p>
+								</div>
+								<div class="text-4xl">🍝</div>
+							</div>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+								</svg>
+								<span>First Saturday of every month</span>
+							</div>
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+								</svg>
+								<span>6:00 PM - 9:00 PM</span>
+							</div>
+							<p class="text-gray-700 mb-4">
+								Join us for a delicious evening featuring traditional Italian dishes prepared by our members 
+								using authentic family recipes passed down through generations.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-2xl font-bold text-italian-green">$25/person</span>
+								<button class="bg-italian-green text-white px-6 py-2 rounded-lg hover:bg-green-700 transition-colors">
+									Reserve Seat
+								</button>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Event 2 -->
+					<div class="bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden">
+						<div class="bg-italian-red text-white p-4">
+							<div class="flex justify-between items-start">
+								<div>
+									<h3 class="font-display text-2xl font-bold mb-2">Bocce Ball Tournament</h3>
+									<p class="text-red-100">Weekly games & seasonal championships</p>
+								</div>
+								<div class="text-4xl">⚽</div>
+							</div>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+								</svg>
+								<span>Every Thursday</span>
+							</div>
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+								</svg>
+								<span>7:00 PM - 9:00 PM</span>
+							</div>
+							<p class="text-gray-700 mb-4">
+								Experience the traditional Italian sport of bocce ball! All skill levels welcome. 
+								Equipment provided. Seasonal tournaments with prizes for winners.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-2xl font-bold text-italian-red">Free</span>
+								<button class="bg-italian-red text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors">
+									Join Game
+								</button>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Event 3 -->
+					<div class="bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden">
+						<div class="bg-lodge-gold text-lodge-navy p-4">
+							<div class="flex justify-between items-start">
+								<div>
+									<h3 class="font-display text-2xl font-bold mb-2">Italian Language Classes</h3>
+									<p class="text-yellow-800">Learn with native speakers</p>
+								</div>
+								<div class="text-4xl">🎓</div>
+							</div>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+								</svg>
+								<span>Tuesdays & Thursdays</span>
+							</div>
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+								</svg>
+								<span>7:00 PM - 8:30 PM</span>
+							</div>
+							<p class="text-gray-700 mb-4">
+								Learn Italian in a fun, supportive environment with native speakers. Classes for all levels 
+								from beginner to advanced. Materials included.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-2xl font-bold text-lodge-gold">$15/class</span>
+								<button class="bg-lodge-gold text-lodge-navy px-6 py-2 rounded-lg hover:bg-yellow-400 transition-colors">
+									Enroll Now
+								</button>
+							</div>
+						</div>
+					</div>
+					
+					<!-- Event 4 -->
+					<div class="bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden">
+						<div class="bg-lodge-navy text-white p-4">
+							<div class="flex justify-between items-start">
+								<div>
+									<h3 class="font-display text-2xl font-bold mb-2">Festa di San Giuseppe</h3>
+									<p class="text-blue-100">Annual St. Joseph's Day Celebration</p>
+								</div>
+								<div class="text-4xl">🎭</div>
+							</div>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+								</svg>
+								<span>March 19th</span>
+							</div>
+							<div class="flex items-center mb-4 text-gray-600">
+								<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+								</svg>
+								<span>2:00 PM - 8:00 PM</span>
+							</div>
+							<p class="text-gray-700 mb-4">
+								Our biggest celebration of the year! Traditional Italian feast, live music, dancing, 
+								and cultural performances. Open to the entire community.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-2xl font-bold text-lodge-navy">$35/person</span>
+								<button class="bg-lodge-navy text-white px-6 py-2 rounded-lg hover:bg-blue-900 transition-colors">
+									Buy Tickets
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Regular Activities -->
+		<section class="py-16 bg-gray-50">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-12">
+					<h2 class="font-display text-4xl font-bold text-lodge-navy mb-6">
+						Regular Activities
+					</h2>
+					<p class="text-xl text-gray-600">
+						Ongoing programs you can join anytime
+					</p>
+				</div>
+				
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+					<div class="text-center">
+						<div class="bg-italian-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+							👥
+						</div>
+						<h3 class="font-semibold text-xl mb-3">Social Hours</h3>
+						<p class="text-gray-600 mb-4">
+							Casual gatherings every Friday evening for drinks, conversation, and friendship.
+						</p>
+						<p class="text-sm text-gray-500">Fridays 6-9 PM</p>
+					</div>
+					
+					<div class="text-center">
+						<div class="bg-italian-red text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+							👶
+						</div>
+						<h3 class="font-semibold text-xl mb-3">Youth Programs</h3>
+						<p class="text-gray-600 mb-4">
+							Cultural education and activities for children and teenagers to connect with their heritage.
+						</p>
+						<p class="text-sm text-gray-500">Saturdays 10 AM-12 PM</p>
+					</div>
+					
+					<div class="text-center">
+						<div class="bg-lodge-gold text-lodge-navy w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+							📚
+						</div>
+						<h3 class="font-semibold text-xl mb-3">Book Club</h3>
+						<p class="text-gray-600 mb-4">
+							Monthly discussions of Italian literature and books about Italian culture and history.
+						</p>
+						<p class="text-sm text-gray-500">Second Sunday 2-4 PM</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Event Calendar -->
+		<section class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-12">
+					<h2 class="font-display text-4xl font-bold text-lodge-navy mb-6">
+						Monthly Calendar
+					</h2>
+					<p class="text-xl text-gray-600">
+						Your guide to all lodge activities
+					</p>
+				</div>
+				
+				<div class="bg-gray-50 rounded-lg p-8">
+					<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+						<div>
+							<h4 class="font-semibold text-lg mb-3 text-italian-green">Week 1</h4>
+							<ul class="space-y-2 text-sm text-gray-600">
+								<li>• Italian Dinner (Sat)</li>
+								<li>• Language Class (Tue/Thu)</li>
+								<li>• Bocce Ball (Thu)</li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="font-semibold text-lg mb-3 text-italian-red">Week 2</h4>
+							<ul class="space-y-2 text-sm text-gray-600">
+								<li>• Book Club (Sun)</li>
+								<li>• Language Class (Tue/Thu)</li>
+								<li>• Bocce Ball (Thu)</li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="font-semibold text-lg mb-3 text-lodge-gold">Week 3</h4>
+							<ul class="space-y-2 text-sm text-gray-600">
+								<li>• Language Class (Tue/Thu)</li>
+								<li>• Bocce Ball (Thu)</li>
+								<li>• Social Hour (Fri)</li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="font-semibold text-lg mb-3 text-lodge-navy">Week 4</h4>
+							<ul class="space-y-2 text-sm text-gray-600">
+								<li>• Language Class (Tue/Thu)</li>
+								<li>• Bocce Ball (Thu)</li>
+								<li>• Youth Programs (Sat)</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="py-16 bg-italian-green text-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h2 class="font-display text-4xl font-bold mb-6">
+					Join Us at Our Next Event
+				</h2>
+				<p class="text-xl mb-8 max-w-3xl mx-auto">
+					Experience authentic Italian culture and build lasting friendships with our community
+				</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center">
+					<a href="/membership" class="bg-white text-italian-green px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+						Become a Member
+					</a>
+					<a href="/contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-italian-green transition-colors">
+						Contact Us
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+	
+	<Footer />
+</Layout>
